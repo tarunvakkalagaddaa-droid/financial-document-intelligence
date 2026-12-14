@@ -1,0 +1,8 @@
+Sample Traders Pvt Ltd (fictional)
+Balance Sheet as on 31/03/2026
+
+Total Current Assets: 8,50,000
+Total Assets: 20,00,000
+Total Current Liabilities: 4,00,000
+Total Liabilities: 9,00,000
+Total Equity: 11,00,000

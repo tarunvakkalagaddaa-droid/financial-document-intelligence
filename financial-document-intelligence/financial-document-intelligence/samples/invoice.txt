@@ -1,0 +1,9 @@
+INVOICE (sample, fictional)
+Invoice Date: 10/12/2026
+Due Date: 25/12/2026
+Bill To: Example Customer
+
+Consulting services      50,000
+Subtotal: 50,000
+GST (18%): 9,000
+Total Amount Due: 59,000
